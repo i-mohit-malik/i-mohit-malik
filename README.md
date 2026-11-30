@@ -45,7 +45,6 @@ I work where industrial robotics meets simulation: digital twins in NVIDIA Omniv
 
 ## GitHub activity
 
-<p>
-  <img src="metrics.overview.svg" alt="GitHub overview and contribution calendar" width="49%">
-  <img src="metrics.languages.svg" alt="Languages and coding habits" width="49%">
+<p align="center">
+  <img src="metrics.svg" alt="GitHub activity, repositories, languages and contribution calendar" width="100%">
 </p>
