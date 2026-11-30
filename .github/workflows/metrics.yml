@@ -14,8 +14,9 @@ jobs:
     permissions:
       contents: write
     steps:
-      # One wide image, so every section shares the same grid and nothing has to be aligned by hand
-      - name: Profile metrics
+      # A single short strip: most used languages across my repositories.
+      # GitHub already shows the contribution calendar under the README, so it is not repeated here.
+      - name: Languages
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
@@ -24,8 +25,7 @@ jobs:
           filename: metrics.svg
           config_display: large
           config_timezone: Europe/Berlin
-          # Community stats are left out until there is something to show
-          base: header, activity, repositories
+          base: ""
           # 3dgrut-windows is mostly NVIDIA's code, so it is left out of the language count
           repositories_skipped: |
             i-mohit-malik/3dgrut-windows
@@ -33,5 +33,3 @@ jobs:
           plugin_languages_sections: most-used
           plugin_languages_details: percentage, bytes-size
           plugin_languages_limit: 8
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year
