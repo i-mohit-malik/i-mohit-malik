@@ -1,7 +1,7 @@
 <img src="assets/banner.svg" alt="Mohit Malik: Physical AI, robot simulation and digital twins. M.Eng. Mechatronic and Cyber-Physical Systems at THD Deggendorf, formerly EDAG (BMW plant simulation)." width="100%">
 
 <p align="justify">
-I spent two years validating robot cells for BMW plants in simulation, and now study Mechatronic and Cyber-Physical Systems at THD Deggendorf. I build digital twins in NVIDIA Omniverse and OpenUSD, train robots in Isaac Sim and Isaac Lab, and work with ROS 2, with Physical AI for industry as the goal.
+M.Eng. student in Mechatronic and Cyber-Physical Systems at Deggendorf Institute of Technology with 2+ years of industrial robot simulation at EDAG INDIA on BMW plants projects across Germany, the USA, Hungary &amp; Mexico. With an industrial background in KUKA robot cells and safety, I build sim-ready digital twin pipelines in NVIDIA Omniverse, train PPO reinforcement learning policies in Isaac Sim, and integrate Meta Quest 3 ROS 2 Teleop in Isaac Lab for imitation learning. Bridging physical robotics with virtual environments drives my focus on Industrial AI applications.
 </p>
 
 **[LinkedIn](https://www.linkedin.com/in/mohit--malik/)** &nbsp;·&nbsp; **[Portfolio](https://mohit--malik.vercel.app/)**
