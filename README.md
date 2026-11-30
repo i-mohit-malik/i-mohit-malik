@@ -6,6 +6,8 @@ I spent two years validating robot cells for BMW plants in simulation, and now s
 
 **[LinkedIn](https://www.linkedin.com/in/mohit--malik/)** &nbsp;·&nbsp; **[Portfolio](https://mohit--malik.vercel.app/)**
 
+<img src="metrics.svg" alt="Most used languages" width="100%">
+
 ## Projects
 
 **[omniverse-kit-extensions](https://github.com/i-mohit-malik/omniverse-kit-extensions)** &nbsp; <sub><img src="assets/dot-python.svg" width="10" alt=""> Python &nbsp;·&nbsp; NVIDIA Omniverse Kit</sub><br>
@@ -35,5 +37,3 @@ Offline semantic video search with local vision-language and embedding models.
 ## Now
 
 Leading a 12-person team on SAE Level 4 rover autonomy at THD, and studying robot learning from reinforcement learning to vision-language-action models.
-
-<img src="metrics.svg" alt="Most used languages" width="100%">
