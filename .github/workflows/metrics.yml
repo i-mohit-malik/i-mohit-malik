@@ -1,0 +1,51 @@
+name: Metrics
+
+on:
+  # Refresh once a day (03:17 UTC)
+  schedule: [{cron: "17 3 * * *"}]
+  # Allow a manual run from the Actions tab
+  workflow_dispatch:
+  # Refresh when the profile itself changes
+  push: {branches: ["main"]}
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      # Left image: profile overview and the contribution calendar
+      - name: Overview
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: i-mohit-malik
+          template: classic
+          filename: metrics.overview.svg
+          base: header, activity, community, repositories, metadata
+          config_timezone: Europe/Berlin
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+
+      # Right image: languages and coding habits
+      - name: Languages and habits
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: i-mohit-malik
+          template: classic
+          filename: metrics.languages.svg
+          base: ""
+          config_timezone: Europe/Berlin
+          # 3dgrut-windows is mostly NVIDIA's code, so it is left out of the language count
+          repositories_skipped: |
+            i-mohit-malik/3dgrut-windows
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_details: percentage, bytes-size
+          plugin_languages_limit: 8
+          plugin_habits: yes
+          plugin_habits_facts: yes
+          plugin_habits_charts: yes
+          plugin_habits_from: 200
+          plugin_habits_days: 14
